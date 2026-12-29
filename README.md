@@ -13,4 +13,21 @@ TypeScript + React と Spring Boot の REST API を学ぶためのプロジェ�
 | `docs/` | カリキュラム・進捗 | 作成済み |
 
 ## 起動手順
-<!-- ステージ0・4で、自分で書き足す -->
+### フロントエンド
+Node.js 26 が必要。
+
+```powershell
+cd frontend
+npm install     # 初回と、package.json が変わったとき
+npm run dev
+```
+
+ブラウザで http://localhost:5173/ を開く（ポートが使用中なら別の番号になるので、ターミナルの表示に従う）。止めるときは `Ctrl + C`。
+
+| コマンド | 内容 |
+|---|---|
+| `npm run build` | 型を調べ、配布用のファイルを `dist/` に作る |
+| `npm run lint` | 問題になりやすい書き方を調べる |
+
+### バックエンド
+<!-- ステージ4で書き足す -->
