@@ -51,12 +51,12 @@
 | バックエンド | `backend/`（Spring Boot。ステージ6でユーザーが Spring Initializr で生成する） |
 | DB | PostgreSQL（ステージ8で、このリポジトリの `compose.yaml` にユーザーが作る。DB は `reactwork` とテスト用の `reactwork_test`）。SQL Server は比較のときだけ JAVA_WORK のコンテナを使う |
 | クラウド | Google Cloud を無料の範囲で使う（ステージ21から。決まりは `docs/curriculum.md` の「Google Cloud を無料で使い倒す」） |
-| リポジトリ | GitHub。今は Private で、ステージ1で Public にする |
+| リポジトリ | GitHub（Public）。`main` と `develop` は Ruleset で保護し、変更はプルリクエストで入れる |
 | OS / シェル | Windows 11 / PowerShell 5.1 |
 
 ## 既知の注意点
 - PowerShell の実行ポリシーが未設定（実質 `Restricted`）のままだと、ユーザーのターミナルで `npm` が「スクリプトの実行が無効」で失敗する。ステージ0で `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` を説明して、ユーザー自身に実行してもらう。
 - Node.js を入れる前から開いていた VS Code / ターミナルは PATH が古い。再起動が必要。
 - Git は 2026-12-29 に導入済み（リポジトリは `REACT_WORK` 直下）。コミットはユーザーが行う。レビューでは `git diff` を使う。
-- リポジトリは Public にする前提。パスワード・鍵・個人情報は、練習用でもファイルに書かない（`docs/` と `CLAUDE.md` も公開される）。
+- リポジトリは Public。パスワード・鍵・個人情報は、練習用でもファイルに書かない（`docs/` と `CLAUDE.md` も公開される）。
 - お金がかかる可能性のある操作は、課題として出す前に最新の料金と無料枠を公式ページで確かめ、ユーザーに伝える。
